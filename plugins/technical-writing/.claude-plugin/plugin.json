@@ -1,0 +1,13 @@
+{
+  "name": "technical-writing",
+  "version": "1.0.0",
+  "description": "Agents and skills for structured technical writing: articles, whitepapers, architecture docs, and design frameworks.",
+  "author": {
+    "name": "Tom Bohn",
+    "url": "https://github.com/TOM-BOHN"
+  },
+  "keywords": [
+    "technical-writing", "documentation", "articles", "whitepapers",
+    "voice", "style", "framework", "review", "dictation"
+  ]
+}
