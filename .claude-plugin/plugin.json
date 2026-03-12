@@ -1,0 +1,13 @@
+{
+  "name": "claude-plugins",
+  "version": "0.2.0",
+  "description": "Personal monorepo of Claude Code plugins for technical writing, solution architecture, and marketing workflows.",
+  "author": {
+    "name": "Tom Bohn",
+    "url": "https://github.com/TOM-BOHN"
+  },
+  "homepage": "https://github.com/TOM-BOHN/claude-plugins",
+  "repository": "https://github.com/TOM-BOHN/claude-plugins",
+  "license": "MIT",
+  "keywords": ["claude-code", "plugins", "technical-writing", "monorepo"]
+}
